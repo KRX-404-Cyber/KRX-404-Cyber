@@ -36,6 +36,8 @@
 
 ## 😂 Ce que je fais (vraiment)
 
+![Terminal animé](terminal.gif)
+
 ```
 $ whoami
 > KRX_404 — futur pentester, actuel casseur de labs
@@ -67,13 +69,7 @@ $ sudo rm -rf mes_erreurs
 
 ## 📊 Mes stats (100% honnêtes)
 
-```
-Motivation          ████████████████████ 100%
-Curiosité           ████████████████████ 100%
-Café dans le sang   █████████████████░░░  95%
-Sommeil             ███░░░░░░░░░░░░░░░░░  15%
-Abandon             ░░░░░░░░░░░░░░░░░░░░   0%
-```
+![Stats animées](stats.gif)
 
 ---
 
