@@ -26,10 +26,10 @@ Salut moi c'est **KRX_404** — étudiant IFRI au Bénin, en route vers le pente
 ### Languages and Tools:
 
 #### Languages I've mastered:
-![Python](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg) ![JavaScript](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg) ![Bash](https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg) ![HTML5](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg) ![CSS3](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg)
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3">
 
 #### Security — my arsenal:
-![Burp Suite](https://raw.githubusercontent.com/devicons/devicon/master/icons/burpsuite/burpsuite-original.svg) ![Wireshark](https://raw.githubusercontent.com/devicons/devicon/master/icons/wireshark/wireshark-original.svg) ![Linux](https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg) ![Docker](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg)
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40" alt="Docker">
 
 - **Pentest Web :** Burp Suite, OWASP ZAP, PortSwigger Academy
 - **Réseau :** Wireshark, nmap, Cisco Packet Tracer
