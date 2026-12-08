@@ -13,7 +13,9 @@
 
 ## 👨‍💻 Who am I?
 
-Salut moi c'est **KRX_404** — étudiant IFRI au Bénin, en route vers le pentest junior. J'apprends en public : labs, write-ups, notes de route.
+**FR —** Passionné de cybersécurité, grave motivé, discipliné et curieux. J'apprends en pratiquant : pentest web, analyse réseau, reporting clair. Chaque lab me rend plus fort, chaque faille trouvée est une leçon, chaque rapport est une preuve de ce que je sais faire.
+
+**EN —** A highly motivated cybersecurity enthusiast, driven by curiosity, discipline, and the will to learn by doing. I focus on web penetration testing, network analysis, and clear reporting — turning every lab into a skill, and every skill into a result.
 
 ## 📚 Key Skills:
 
