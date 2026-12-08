@@ -5,7 +5,7 @@
 │
 │  Status  : Learning in public, step by step
 │  Target  : Junior Penetration Tester
-│  Nindô   : 1 lab fini = 1 write-up
+│  Nindô   : Devenir le Hokage de la cyber — protéger les autres en maîtrisant les failles
 │  whoami  : Parrot OS fanatic
 │
 └──────────────────────────────────┘
