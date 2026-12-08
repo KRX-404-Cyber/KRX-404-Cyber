@@ -25,12 +25,13 @@
 
 ## 🎮 Choisis ton KRX_404
 
-| Mode | Description |
-|---|---|
-| 🥷 **Shadow** | Dans l'ombre, je construis ma force |
-| 🔥 **Motivé** | Grave motivé, discipliné, curieux — je ne lâche rien |
-| 🍜 **Naruto** | Devenir le Hokage de la cyber — protéger les autres en maîtrisant les failles |
-| 🎯 **Cible** | Le sommet, rien de moins |
+<div align="center">
+
+![Choisis ton KRX_404 - animé](modes.gif)
+
+*Shadow · Motivé · Naruto · Cible — le mode change tout seul*
+
+</div>
 
 ---
 
