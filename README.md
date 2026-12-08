@@ -2,6 +2,8 @@
 
 ![KRX_404 animé](banner.gif)
 
+<img src="hello.jpg" width="400" alt="Hello friend - KRX_404">
+
 # KRX_404
 ### *le gars qui parle aux serveurs, pas aux gens*
 
