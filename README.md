@@ -36,22 +36,13 @@
 
 ## 😂 Ce que je fais (vraiment)
 
+<div align="center">
+
 ![Terminal animé](terminal.gif)
 
-```
-$ whoami
-> KRX_404 — futur pentester, actuel casseur de labs
+*le terminal qui tape tout seul — futur pentester, actuel casseur de labs*
 
-$ cat mes_super_pouvoirs.txt
-> - Trouver une faille à 3h du matin
-> - Lire un log comme un roman policier
-> - Dire "c'est bon, j'ai compris" puis googler 20 minutes après
-> - Transformer un café en write-up
-
-$ sudo rm -rf mes_erreurs
-> [sudo] password for KRX_404 : ********
-> Erreur : trop d'erreurs. On garde, ça fait des souvenirs.
-```
+</div>
 
 ---
 
