@@ -3,7 +3,7 @@
 ```
 ┌──[ KRX_404 ]──[ 🐧 ]
 │
-│  Status  : Learning in public, step by step
+│  Status  : Dans l'ombre, je construis ma force
 │  Target  : Le sommet, rien de moins
 │  Nindô   : Devenir le Hokage de la cyber — protéger les autres en maîtrisant les failles
 │  whoami  : Parrot OS fanatic
