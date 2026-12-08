@@ -13,16 +13,6 @@
 
 ---
 
-## 🗂️ Mes projets — clique, visite, rigole
-
-| | | |
-|---|---|---|
-| <div align="center">🕶️<br>**[KRX_404](https://github.com/RicardoKOUKOUI/KRX_404)**<br>Mon parcours cyber, blog & write-ups Bandit<br>`Cyber` `Blog` `Write-ups`</div> | <div align="center">📡<br>**[wifi-acces](https://github.com/RicardoKOUKOUI/wifi-acces)**<br>Radar Wi-Fi et scripts Python<br>`Python` `Wi-Fi` `Réseau`</div> | <div align="center">🚀<br>**[nasaspace](https://github.com/RicardoKOUKOUI/nasaspace)**<br>ASTRO-PULSE, console santé astronaute<br>`TypeScript` `NASA` `Space Apps`</div> |
-| <div align="center">🩸<br>**[SOS-SANG-229](https://github.com/RicardoKOUKOUI/SOS-SANG-229)**<br>Don de sang, urgence & solidarité<br>`App` `Santé` `Bénin`</div> | <div align="center">🎬<br>**[Watch-movie](https://github.com/RicardoKOUKOUI/Watch-movie)**<br>Regarder des films, simplement<br>`Web` `Films`</div> | <div align="center">🏥<br>**[MediRisk](https://github.com/RicardoKOUKOUI/MediRisk)**<br>Risque médical, données & analyse<br>`Python` `Data` `Santé`</div> |
-| <div align="center">🛡️<br>**[MaTrust](https://github.com/RicardoKOUKOUI/MaTrust)**<br>Confiance & sécurité, projet perso<br>`Sécurité` `Web`</div> | <div align="center">📚<br>**[Studynet](https://github.com/RicardoKOUKOUI/Studynet)**<br>Études, notes & entraide<br>`Études` `Web`</div> | <div align="center">✨<br>**[profil-krx-404-cyber](https://github.com/KRX-404-Cyber/profil-krx-404-cyber)**<br>Mon profil en motion design<br>`Motion` `Terminal` `Fun`</div> |
-
----
-
 ## 🎮 Choisis ton KRX_404
 
 <div align="center">
@@ -35,7 +25,7 @@
 
 ---
 
-## 😂 Ce que je fais (vraiment)
+## Ce que je fais (vraiment)
 
 <div align="center">
 
