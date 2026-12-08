@@ -1,6 +1,6 @@
 <div align="center">
 
-![Typing](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=FF2E88&center=true&vCenter=true&width=600&lines=Salut%2C+moi+c'est+KRX_404+%F0%9F%91%8B;Je+n'apprends+pas+%C3%A0+hacker...;...je+hack+pour+apprendre+%F0%9F%98%8E;Dans+l'ombre%2C+je+construis+ma+force+%F0%9F%8C%91)
+![KRX_404 animé](banner.gif)
 
 # 🕶️ KRX_404
 ### *le gars qui parle aux serveurs, pas aux gens*
