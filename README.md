@@ -53,6 +53,11 @@
 
 ![Stats animées](stats.gif)
 
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=KRX-404-Cyber&theme=dark&hide_border=true&date_format=%d%20%b%20%Y)
+
+> **« Dans l'ombre, je construis ma force. Le sommet, rien de moins. »**
+> — KRX_404
+
 ---
 
 ## 🎯 Ma mission
